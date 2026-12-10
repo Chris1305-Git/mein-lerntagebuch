@@ -3,7 +3,7 @@
 
 
 ## Abend Session Git & GitHub: Versionskontrolle & Kollaboration
-### super Vertiefung von Hans !!
+### super Vertiefung mit Hans !!
 #### Git – Die wichtigsten Befehle
 
 | Befehl | Bedeutung |
