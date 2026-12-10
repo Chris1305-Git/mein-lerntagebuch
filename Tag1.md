@@ -29,3 +29,11 @@ https://drublic.github.io/dl-school-git/?lang=de
 email Test
 363494499+Chris1305-Git@users.noreply.github.com
 
+## Git – Lernziele der Session
+
+- **Daily Loop:** `status → add → commit → push → pull`
+- **Branch-Workflow:** Branch erstellen, Pull Request (PR) öffnen, Review durchführen und `main` schützen.
+- **Merge-Konflikte:** Änderungen auswählen oder kombinieren und anschließend committen.
+- **Git Worktree:** Parallel an mehreren Branches arbeiten, ohne `stash` zu benötigen.
+- **KI-generierter Code:** Auf separaten Branches arbeiten, Änderungen mit `git diff` prüfen und kleine Commits erstellen.
+- **Repository wiederherstellen:** Fehler erkennen, korrigieren und einen sauberen Zustand herstellen.
