@@ -4,6 +4,9 @@
 
 ## Abend Session Git & GitHub: Versionskontrolle & Kollaboration
 ### super Vertiefung mit Hans !!
+https://drublic.github.io/dl-school-git/?lang=de
+
+
 #### Git – Die wichtigsten Befehle
 
 | Befehl | Bedeutung |
@@ -25,3 +28,4 @@
 ****
 email Test
 363494499+Chris1305-Git@users.noreply.github.com
+
