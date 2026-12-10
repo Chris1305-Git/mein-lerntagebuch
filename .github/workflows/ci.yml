@@ -13,7 +13,7 @@ jobs:
       - name: Dateien überprüfen
         run: |
           test -f README.md
-          for i in {1..1}; do
+          for i in {1..7}; do
             test -f "Tag$i.md" || exit 1
           done
           echo "Alle Dateien vorhanden!"
